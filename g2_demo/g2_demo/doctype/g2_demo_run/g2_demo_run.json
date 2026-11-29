@@ -1,0 +1,146 @@
+{
+ "doctype": "DocType",
+ "module": "G2 Demo",
+ "engine": "InnoDB",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "creation": "2026-11-30 00:00:00.000000",
+ "modified": "2026-11-30 00:00:00.000000",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "links": [],
+ "actions": [],
+ "name": "G2 Demo Run",
+ "autoname": "format:G2-DEMO-{#####}",
+ "naming_rule": "Expression",
+ "title_field": "company",
+ "in_create": 1,
+ "track_changes": 0,
+ "fields": [
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nRunning\nCompleted\nCompleted with Errors\nFailed\nUninstalling\nUninstalled",
+   "default": "Planned",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "days",
+   "fieldtype": "Int",
+   "label": "Days of POS Trading",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "seed",
+   "fieldtype": "Int",
+   "label": "Seed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "started_at",
+   "fieldtype": "Datetime",
+   "label": "Started At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "finished_at",
+   "fieldtype": "Datetime",
+   "label": "Finished At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_summary",
+   "fieldtype": "Section Break",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Long Text",
+   "label": "Documents Created",
+   "read_only": 1
+  },
+  {
+   "fieldname": "failures",
+   "fieldtype": "Long Text",
+   "label": "Failures",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_details",
+   "fieldtype": "Section Break",
+   "label": "Details",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "params",
+   "fieldtype": "Code",
+   "label": "Parameters",
+   "options": "JSON",
+   "read_only": 1
+  },
+  {
+   "fieldname": "log",
+   "fieldtype": "Long Text",
+   "label": "Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Long Text",
+   "label": "Error",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "status",
+  "company",
+  "column_break_1",
+  "days",
+  "seed",
+  "started_at",
+  "finished_at",
+  "section_summary",
+  "summary",
+  "failures",
+  "section_details",
+  "params",
+  "log",
+  "error"
+ ]
+}
